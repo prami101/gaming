@@ -222,7 +222,7 @@ button:active{transform:translateY(1px) scale(.985)}
     radial-gradient(circle at 18% 74%,rgba(255,255,255,.07) 0 8px,transparent 9px),
     radial-gradient(circle at 82% 74%,rgba(255,255,255,.07) 0 8px,transparent 9px);
 }
-.platform,.door,.npcWrap,.sign,.hazard,.plant,.column,.lantern,.flower,.snowdrop,.tree,.occluder,.brazier,.rock,.grassTuft,.collectible,.ambience-bat,.ambience-spider,.ambience-vampire,.ambience-web,.end-goth-girl{
+.platform,.door,.npcWrap,.sign,.hazard,.plant,.column,.lantern,.flower,.snowdrop,.tree,.occluder,.brazier,.rock,.grassTuft,.collectible,.ambience-bat,.ambience-spider,.ambience-vampire{
   position:absolute;z-index:12;
 }
 .platform{
@@ -342,11 +342,10 @@ button:active{transform:translateY(1px) scale(.985)}
   50%{transform:scaleY(1.12) translateY(-2px)}
 }
 .ambience-bat{
-  width:38px;height:16px;opacity:.72;pointer-events:none;z-index:11;
-  filter:drop-shadow(0 2px 4px rgba(0,0,0,.35));
+  width:36px;height:16px;opacity:.6;pointer-events:none;z-index:11;
 }
 .ambience-bat::before{
-  content:"";position:absolute;inset:0;background:#0d0d15;
+  content:"";position:absolute;inset:0;background:#0f1018;
   clip-path:polygon(0 60%,16% 30%,35% 58%,50% 20%,65% 58%,84% 30%,100% 60%,76% 52%,50% 100%,24% 52%);
 }
 .ambience-spider{
@@ -359,156 +358,15 @@ button:active{transform:translateY(1px) scale(.985)}
     linear-gradient(135deg,transparent 46%,#1b1c24 46% 49%,transparent 49%);
 }
 .ambience-vampire{
-  width:38px;height:88px;pointer-events:none;z-index:11;opacity:.62;
-  filter:drop-shadow(0 4px 10px rgba(0,0,0,.28));
+  width:32px;height:78px;pointer-events:none;z-index:11;opacity:.5;
 }
 .ambience-vampire::before{
-  content:"";position:absolute;left:10px;top:0;width:18px;height:18px;border-radius:50%;background:#f0e3da;
-  box-shadow:0 8px 0 -6px #5b0f1d;
+  content:"";position:absolute;left:8px;top:0;width:16px;height:16px;border-radius:50%;background:#120f15;
 }
 .ambience-vampire::after{
-  content:"";position:absolute;left:0;top:14px;width:38px;height:74px;background:linear-gradient(180deg,#24111a,#09070b);
-  clip-path:polygon(50% 0%,82% 10%,100% 100%,0 100%,18% 10%);
+  content:"";position:absolute;left:0;top:14px;width:32px;height:64px;background:#15111b;
+  clip-path:polygon(50% 0%,82% 12%,100% 100%,0% 100%,18% 12%);
 }
-.ambience-web{
-  width:96px;height:96px;border-radius:50%;opacity:.34;pointer-events:none;z-index:11;
-}
-.ambience-web::before,.ambience-web::after{
-  content:"";position:absolute;inset:0;border-radius:50%;border:1px solid rgba(228,228,240,.22);
-}
-.ambience-web::after{inset:12px}
-.ambience-web .line{
-  position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(228,228,240,.2);transform-origin:center;
-}
-.ambience-web .line:nth-child(2){transform:rotate(30deg)}
-.ambience-web .line:nth-child(3){transform:rotate(60deg)}
-.ambience-web .line:nth-child(4){transform:rotate(90deg)}
-.ambience-web .line:nth-child(5){transform:rotate(120deg)}
-.ambience-web .line:nth-child(6){transform:rotate(150deg)}
-.end-goth-girl{
-  position:absolute;left:412px;bottom:10px;width:118px;height:196px;z-index:15;
-}
-.end-goth-girl .hair{
-  position:absolute;left:24px;top:6px;width:70px;height:84px;border-radius:34px;
-  background:linear-gradient(180deg,#b56042 0%,#8a3a24 42%,#451311 100%);
-  box-shadow:inset 0 -10px 0 rgba(54,13,12,.22);
-}
-.end-goth-girl .head{
-  position:absolute;left:38px;top:20px;width:42px;height:50px;border-radius:48% 48% 52% 52%;
-  background:#f3e8df;box-shadow:inset 0 -4px 0 rgba(0,0,0,.05);
-}
-.end-goth-girl .brow{
-  position:absolute;top:35px;width:9px;height:2px;background:#3a281f;border-radius:3px;
-}
-.end-goth-girl .brow.left{left:46px;transform:rotate(-8deg)}
-.end-goth-girl .brow.right{left:62px;transform:rotate(8deg)}
-.end-goth-girl .eye{
-  position:absolute;top:39px;width:5px;height:5px;background:#5aa3ff;border-radius:50%;
-  box-shadow:0 0 0 2px rgba(0,0,0,.86),0 0 8px rgba(90,163,255,.28);
-}
-.end-goth-girl .eye.left{left:49px}
-.end-goth-girl .eye.right{left:66px}
-.end-goth-girl .nose{
-  position:absolute;left:58px;top:43px;width:3px;height:10px;border-radius:3px;background:rgba(136,103,90,.28);
-}
-.end-goth-girl .mouth{
-  position:absolute;left:54px;top:56px;width:12px;height:5px;border-bottom:2px solid #6f2a36;border-radius:0 0 10px 10px;
-}
-.end-goth-girl .dress{
-  position:absolute;left:20px;top:64px;width:78px;height:104px;
-  background:linear-gradient(180deg,#181924,#05050a);
-  clip-path:polygon(50% 0%,84% 12%,100% 100%,0 100%,16% 12%);
-}
-.end-goth-girl .arm{position:absolute;top:82px;width:11px;height:44px;background:#f0ddd0;border-radius:10px}
-.end-goth-girl .arm.left{left:18px;transform:rotate(12deg)}
-.end-goth-girl .arm.right{left:88px;transform:rotate(-14deg)}
-.end-goth-girl .leg{position:absolute;bottom:0;width:10px;height:46px;background:#090a0f;border-radius:8px}
-.end-goth-girl .leg.left{left:47px}.end-goth-girl .leg.right{left:63px}
-
-.win-panel{
-  position:relative;
-  overflow:hidden;
-  padding-bottom:244px;
-}
-.end-tableau{
-  position:absolute;left:16px;right:16px;bottom:12px;height:220px;overflow:hidden;
-  border-radius:18px;border:1px solid rgba(216,181,106,.16);
-  background:
-    radial-gradient(circle at 50% 18%,rgba(157,116,255,.14),transparent 28%),
-    linear-gradient(180deg,rgba(10,12,20,.15),rgba(4,4,8,.52)),
-    linear-gradient(180deg,#1a1923 0%,#0a0a11 56%,#050509 100%);
-}
-.tableau-glow{
-  position:absolute;inset:auto 0 54px 0;height:120px;
-  background:
-    radial-gradient(circle at 18% 50%,rgba(255,213,112,.18) 0 18%,transparent 20%),
-    radial-gradient(circle at 82% 50%,rgba(255,213,112,.18) 0 18%,transparent 20%),
-    radial-gradient(circle at 50% 40%,rgba(137,89,197,.16) 0 18%,transparent 20%);
-  filter:blur(16px);
-}
-.tableau-floor{
-  position:absolute;left:0;right:0;bottom:0;height:58px;z-index:6;
-  background:linear-gradient(180deg,#545868 0%,#343843 100%);
-  border-top:1px solid rgba(255,255,255,.06);
-}
-.tableau-floor:before{
-  content:"";position:absolute;inset:0;
-  background:
-    radial-gradient(circle at 10% 70%,rgba(255,255,255,.08) 0 10px,transparent 11px),
-    radial-gradient(circle at 23% 72%,rgba(0,0,0,.12) 0 12px,transparent 13px),
-    radial-gradient(circle at 48% 68%,rgba(255,255,255,.07) 0 10px,transparent 11px),
-    radial-gradient(circle at 71% 72%,rgba(0,0,0,.12) 0 12px,transparent 13px),
-    radial-gradient(circle at 88% 70%,rgba(255,255,255,.08) 0 10px,transparent 11px);
-}
-.tableau-church{
-  position:absolute;bottom:46px;width:132px;height:116px;opacity:.3;z-index:7;filter:drop-shadow(0 6px 12px rgba(0,0,0,.25));
-}
-.tableau-church.left{left:86px}
-.tableau-church.right{right:86px}
-.tableau-church:before{
-  content:"";position:absolute;inset:0;background:linear-gradient(180deg,#232536,#0d0d14);
-  clip-path:polygon(0 100%,0 62%,16% 62%,16% 42%,22% 42%,22% 62%,38% 62%,38% 28%,45% 28%,45% 8%,49% 8%,49% 28%,56% 28%,56% 62%,72% 62%,72% 42%,78% 42%,78% 62%,100% 62%,100% 100%);
-}
-.tableau-dragon{
-  position:absolute;left:50%;top:18px;width:250px;height:88px;transform:translateX(-50%);z-index:7;
-  opacity:.42;filter:drop-shadow(0 6px 12px rgba(0,0,0,.35));
-}
-.tableau-dragon:before{
-  content:"";position:absolute;inset:0;background:linear-gradient(180deg,#28131a,#12070a);
-  clip-path:polygon(0 78%,9% 64%,20% 46%,31% 18%,44% 34%,53% 18%,63% 34%,76% 10%,88% 32%,100% 78%,84% 64%,73% 76%,59% 54%,50% 88%,40% 54%,26% 76%,14% 64%);
-}
-.tableau-dragon:after{
-  content:"";position:absolute;left:112px;top:28px;width:26px;height:16px;border-radius:50%;
-  background:radial-gradient(circle at 40% 50%,#ffb36d 0 18%,transparent 20%);
-  filter:blur(1px);
-}
-.tableau-bard{
-  position:absolute;left:252px;bottom:10px;width:104px;height:184px;z-index:14;
-}
-.tableau-bard .victory-blade,
-.end-goth-girl .victory-blade{
-  position:absolute;width:10px;height:72px;border-radius:4px;
-  background:linear-gradient(180deg,#dff7ff,#9ec6ff 45%,#e9f9ff);
-  box-shadow:0 0 10px rgba(158,198,255,.35);
-}
-.tableau-bard .victory-blade{
-  right:-2px;top:86px;transform:rotate(-18deg);
-}
-.end-goth-girl .girl-blade{
-  right:12px;top:92px;height:66px;transform:rotate(18deg);
-}
-.tableau-bard .cape{background:linear-gradient(180deg,#1b1b22,#05060a)}
-.tableau-bard .torso{background:linear-gradient(180deg,#171822,#08090d)}
-.tableau-bard .waist-belt,.tableau-bard .leg{background:linear-gradient(180deg,#171822,#05060a)}
-.tableau-bard .hair-back,.tableau-bard .hair-front,.tableau-bard .hairline,.tableau-bard .goatee{background:linear-gradient(180deg,#4a454d,#1a171d)}
-.tableau-bard .head,.tableau-bard .neck{background:#f1e7d8}
-.tableau-bard .eye{background:#111;box-shadow:0 0 0 2px rgba(0,0,0,.92),0 0 5px rgba(0,0,0,.45)}
-.tableau-bard .mouth{border-bottom:2px solid #351717}
-.tableau-bard .leg:after,
-.end-goth-girl .leg:after{
-  content:"";position:absolute;left:-2px;bottom:-2px;width:14px;height:8px;border-radius:8px;background:#0b0b10;
-}
-
 .door{
   width:96px;height:140px;background:linear-gradient(180deg,#8f693d,#6d4c2b);
   border:3px solid #d4b071;border-radius:22px 22px 10px 10px;
@@ -863,32 +721,13 @@ button:active{transform:translateY(1px) scale(.985)}
     </div>
 
     <div id="winScreen">
-      <div class="panel win-panel">
+      <div class="panel">
         <h1 id="winTitle">You won ✨</h1>
         <p id="winText"></p>
         <p class="small" id="winSubtext"></p>
         <div class="controls">
           <button id="playFinalBtn">Play final melody</button>
           <button id="playAgainBtn">Play again</button>
-        </div>
-        <div class="end-tableau">
-          <div class="tableau-glow"></div>
-          <div class="tableau-church left"></div>
-          <div class="tableau-church right"></div>
-          <div class="ambience-bat" style="left:64px;top:26px;transform:scale(.88)"></div>
-          <div class="ambience-bat" style="left:186px;top:42px;transform:scale(.76)"></div>
-          <div class="ambience-bat" style="right:190px;top:30px;transform:scale(.92)"></div>
-          <div class="ambience-bat" style="right:72px;top:46px;transform:scale(.78)"></div>
-          <div class="tableau-dragon"></div>
-          <div class="ambience-bat" style="left:312px;top:58px;transform:scale(.9)"></div>
-          <div class="ambience-bat" style="right:314px;top:64px;transform:scale(1.02)"></div>
-          <div class="tableau-bard">
-            <div class="cape"></div><div class="hair-back"></div>
-            <div class="head"><div class="hairline"></div><div class="eye left"></div><div class="eye right"></div><div class="nose"></div><div class="mouth"></div><div class="goatee"></div></div>
-            <div class="hair-front"></div><div class="neck"></div><div class="torso"></div><div class="shirt"></div><div class="waist-belt"></div>
-            <div class="arm left"></div><div class="arm right"></div><div class="leg left"></div><div class="leg right"></div>
-            </div>
-          <div class="tableau-floor"></div>
         </div>
       </div>
     </div>
@@ -919,7 +758,7 @@ const translations = {
     clear:"Limpiar", instrumentHint:"En web usa 1–7 o A–J. En móvil toca las notas. Debes memorizar y repetir exactamente la melodía para avanzar.",
     startText:"Guía al bardo por jardines, bosques, cuevas y palacios. Responde preguntas, salta para recoger reliquias y luego toca correctamente la melodía del instrumento para abrir la puerta de cada nivel.",
     startSmall:"Controles web: ← → mover, ↑ o espacio saltar, E o Enter interactuar. En móvil usa las flechas y E.",
-    winTitle:"Ganaste ✨", winText:"Venciste porque respondiste cada enigma, dominaste cada instrumento y abriste la última puerta por mérito propio.", winSubtext:"La noche, por fin, inclina la frente. Bajo campanarios negros y murciélagos en retirada, el reino vuelve a respirar. Ninguna sombra te reclama ya. Has ganado el juego entero con memoria, música y valor, y el camino oscuro se vuelve calma bajo tus pasos.", playFinal:"Tocar melodía final",
+    winTitle:"Ganaste ✨", winText:"Yortur dominó cada instrumento, reunió las reliquias del camino y abrió cada puerta.", winSubtext:"Al final suena una melodía antigua, gótica y electrónica, como un rito sajón soñado en una catedral de niebla.", playFinal:"Tocar melodía final",
     toastRestart:"Aventura reiniciada", toastDoorLocked:"La puerta está cerrada. Responde la pregunta y toca la melodía.",
     toastCollect:n=>`Recogiste una nota ${n}`,
     toastWelcome:n=>`Bienvenido al nivel ${n}`, toastOuch:"Ay", doorOpened:"La puerta se abrió",
@@ -939,7 +778,7 @@ const translations = {
     clear:"Clear", instrumentHint:"On web use 1–7 or A–J. On mobile tap the notes. You must memorize and repeat the exact melody to continue.",
     startText:"Guide the bard through gardens, forests, caves and palaces. Answer questions, leap for relics, and then play each instrument melody correctly to open the door of every level.",
     startSmall:"Web controls: ← → move, ↑ or space jump, E or Enter interact. On mobile use the arrows and E.",
-    winTitle:"You won ✨", winText:"You prevailed because you answered every riddle, mastered every instrument, and opened the final gate by your own merit.", winSubtext:"At last the night bows its head. Beneath black steeples and retreating wings, the realm can breathe again. No shadow lays claim to you now. You have won the whole game through memory, music, and courage, and the dark road turns quiet beneath your steps.", playFinal:"Play final melody",
+    winTitle:"You won ✨", winText:"Yortur mastered every instrument, gathered the relics of the road, and opened every gate.", winSubtext:"At the end, an ancient gothic electronic melody rises like a Saxon ritual inside a ruined cathedral.", playFinal:"Play final melody",
     toastRestart:"Adventure restarted", toastDoorLocked:"Door is locked. Answer the question and play the melody.",
     toastCollect:n=>`You collected a note ${n}`,
     toastWelcome:n=>`Welcome to level ${n}`, toastOuch:"Ouch", doorOpened:"The door opened",
@@ -1076,12 +915,10 @@ function rebuildLevelTextsPreservingState(){
 
 function addGothAmbience(levelEl, idx){
   if(!game.gothMode) return;
-
   [
     {x:220+idx*8,y:88,s:.9},
     {x:600+idx*5,y:126,s:.75},
-    {x:1080+idx*3,y:96,s:1.05},
-    {x:1450+idx*2,y:138,s:.82}
+    {x:1080+idx*3,y:96,s:1.05}
   ].forEach(b=>{
     const el=document.createElement("div");
     el.className="ambience-bat";
@@ -1090,11 +927,9 @@ function addGothAmbience(levelEl, idx){
     el.style.transform=`scale(${b.s})`;
     levelEl.appendChild(el);
   });
-
   [
     {x:420+idx*6,y:118},
-    {x:1520+idx*4,y:168},
-    {x:1880+idx*3,y:214}
+    {x:1520+idx*4,y:168}
   ].forEach(s=>{
     const el=document.createElement("div");
     el.className="ambience-spider";
@@ -1102,27 +937,11 @@ function addGothAmbience(levelEl, idx){
     el.style.top=s.y+"px";
     levelEl.appendChild(el);
   });
-
-  [
-    {x:-18,y:-12,scale:1},
-    {x:levelEl.offsetWidth? levelEl.offsetWidth-88 : 2050, y:52, scale:.86},
-    {x:levels[idx].door.x-16, y:118, scale:.74}
-  ].forEach(w=>{
-    const el=document.createElement("div");
-    el.className="ambience-web";
-    el.style.left=w.x+"px";
-    el.style.top=w.y+"px";
-    el.style.transform=`scale(${w.scale})`;
-    el.innerHTML='<div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>';
-    levelEl.appendChild(el);
-  });
-
   const vamp=document.createElement("div");
   vamp.className="ambience-vampire";
-  vamp.style.left=(1740+idx*7)+"px";
+  vamp.style.left=(1780+idx*5)+"px";
   vamp.style.bottom="182px";
   levelEl.appendChild(vamp);
-
 }
 
 function renderDecor(levelEl,lvl,idx){
@@ -1558,9 +1377,6 @@ function nextLevel(){
 }
 function win(){
   game.running=false;
-  winTitle.textContent=texts.winTitle;
-  winText.textContent=texts.winText;
-  winSubtext.textContent=texts.winSubtext;
   winScreen.style.display='flex';
   musicStop();
   fanfare();
@@ -1760,29 +1576,17 @@ function doorOpenSound(){ beep(392,.10,'triangle',.02); beep(523.25,.14,'triangl
 function musicStart(){
   if(!game.musicOn) return;
   ensureAudio(); clearInterval(musicTimer);
-  const phrases=[
-    [293.66,349.23,392.00,440.00,392.00,466.16,523.25,440.00],
-    [329.63,392.00,440.00,523.25,493.88,440.00,392.00,349.23],
-    [293.66,369.99,440.00,493.88,440.00,392.00,349.23,329.63],
-    [349.23,392.00,466.16,523.25,466.16,440.00,392.00,349.23]
-  ];
+  const phrases=[[293.66,329.63,369.99,440,392,369.99,329.63,293.66],[329.63,392,440,493.88,440,392,369.99,329.63],[293.66,349.23,392,440,392,349.23,329.63,293.66],[369.99,440,493.88,523.25,493.88,440,392,369.99]];
   let phraseIndex=0,noteIndex=0,currentPhrase=phrases[0];
   musicTimer=setInterval(()=>{
     if(!game.running || isOverlayOpen()) return;
     if(noteIndex===0){ currentPhrase=phrases[phraseIndex%phrases.length]; phraseIndex++; }
     const f=currentPhrase[noteIndex], next=currentPhrase[(noteIndex+1)%currentPhrase.length];
-    beep(146.83,.62,'sawtooth',.012); 
-    beep(220,.54,'triangle',.010,.02);
-    beep(f,.24,'triangle',.028);
-    beep(f*.5,.18,'sine',.009,.03);
-    beep((f*1.5),.10,'sine',.006,.09);
-    if(noteIndex%2===1) beep((f+next)/2,.11,'triangle',.009,.07);
-    if(noteIndex===2||noteIndex===6) beep(f*2,.12,'triangle',.008,.05);
-    if(noteIndex===currentPhrase.length-1){
-      beep(f*2,.14,'triangle',.012,.07);
-      beep(next,.18,'sine',.01,.10);
-      beep(next*1.5,.10,'triangle',.007,.16);
-    }
+    beep(146.83,.58,'sawtooth',.01); beep(220,.50,'triangle',.009,.02);
+    beep(f,.22,'triangle',.024); beep(f*.5,.16,'sine',.008,.03);
+    if(noteIndex%2===1) beep((f+next)/2,.10,'triangle',.008,.06);
+    if(noteIndex===2||noteIndex===6) beep(f*1.5,.12,'sine',.008,.04);
+    if(noteIndex===currentPhrase.length-1){ beep(f*2,.12,'triangle',.01,.07); beep(next,.16,'sine',.008,.10); }
     noteIndex=(noteIndex+1)%currentPhrase.length;
   },320);
 }
@@ -1790,34 +1594,29 @@ function musicStop(){ clearInterval(musicTimer); musicTimer=null; }
 function playFinalAnthem(){
   unlockAudio();
   musicStop();
-  const root = 164.81; // E3
-  const bassSteps = [0,-5,-3,-7,0,-5,-8,-7];
-  const rightHand = [
-    [12,11,12,14,15,14,12,11],
-    [10,12,14,15,17,15,14,12],
-    [8,10,12,14,15,14,12,10],
-    [7,8,10,12,14,12,10,8]
-  ];
-  bassSteps.forEach((step,bar)=>{
-    const t=bar*1.24;
-    const bf=root*Math.pow(2,step/12);
-    beep(bf,.95,'sawtooth',.016,t);
-    beep(bf*2,.26,'triangle',.010,t+.14);
-    const phrase=rightHand[bar%rightHand.length];
-    phrase.forEach((n,i)=>{
-      const tt=t+i*0.14;
-      const f=root*Math.pow(2,n/12);
-      beep(f,.18,(i%3===0?'sawtooth':'triangle'),.028,tt);
-      beep(f*2,.11,'sine',.009,tt+.03);
-      if(i%2===0) beep(f*1.5,.08,'triangle',.006,tt+.06);
-    });
+  const root = 164.81;
+  const chant = [0,3,7,10,7,3,8,12,10,7,5,3,0];
+  const bell = [12,15,19,17,15,12,10,12];
+  chant.forEach((step,idx)=>{
+    const t = idx*0.42;
+    const f = root * Math.pow(2, step/12);
+    beep(root/2, .46, 'sawtooth', .012, t);
+    beep(f, .34, idx%3===0 ? 'sawtooth' : 'triangle', .034, t);
+    beep(f*2, .16, 'sine', .01, t+.08);
+    if(idx%2===0) beep(f*1.5, .12, 'triangle', .008, t+.18);
   });
-  [0,3,7,10,12].forEach((step,idx)=>{
-    const t=10.3+idx*0.28;
-    const f=root*Math.pow(2,step/12);
-    beep(root/2,.58,'sawtooth',.013,t);
-    beep(f,.40,'triangle',.032,t);
-    beep(f*2,.18,'sine',.011,t+.08);
+  bell.forEach((step,idx)=>{
+    const t = 0.24 + idx*0.62;
+    const f = root * Math.pow(2, step/12);
+    beep(f, .22, 'triangle', .016, t);
+    beep(f*2, .18, 'sine', .008, t+.03);
+  });
+  [0,5,7,10].forEach((step,idx)=>{
+    const t = 5.9 + idx*0.33;
+    const f = root * Math.pow(2, step/12);
+    beep(root/2, .52, 'sawtooth', .012, t);
+    beep(f, .40, 'triangle', .032, t);
+    beep(f*2, .22, 'sine', .011, t+.07);
   });
 }
 playFinalBtn.onclick = ()=>playFinalAnthem();
